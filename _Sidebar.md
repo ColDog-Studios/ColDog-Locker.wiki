@@ -1,9 +1,20 @@
 ### [Home](https://github.com/ColDog-Studios/ColDog-Locker/wiki)
 
-### [Getting Started](https://github.com/ColDog-Studios/ColDog-Locker/wiki/FAQ)
+---
 
-### [Features](https://github.com/ColDog-Studios/ColDog-Locker/wiki/Features)
+### Introduction
 
-### [Technical Rundown](https://github.com/ColDog-Studios/ColDog-Locker/wiki/Technicial-Rundown)
+- [Getting Started](https://github.com/ColDog-Studios/ColDog-Locker/wiki/FAQ)
 
-### [FAQ](https://github.com/ColDog-Studios/ColDog-Locker/wiki/FAQ)
+---
+
+### Documentation
+
+- [Features](https://github.com/ColDog-Studios/ColDog-Locker/wiki/Features)
+- [FAQ](https://github.com/ColDog-Studios/ColDog-Locker/wiki/FAQ)
+
+---
+
+### Advanced
+
+- [Technical Rundown](https://github.com/ColDog-Studios/ColDog-Locker/wiki/Technicial-Rundown)
