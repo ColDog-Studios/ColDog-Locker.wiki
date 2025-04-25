@@ -1,1 +1,1 @@
-[ColDog Studios](https://www.coldogstudios.com/)
+[ColDog Studios](https://www.coldogstudios.com/) • [ColDog Locker](https://www.coldogstudios.com/projects/coldog-locker/)
