@@ -1,5 +1,3 @@
-# Technical
-
 ## How ColDog Locker Works
 
 All data is stored locally on the machine located at %LOCALAPPDATA%\ColDog Studios\ColDog Locker\
