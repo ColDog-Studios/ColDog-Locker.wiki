@@ -1,16 +1,16 @@
-## Contents
+# Contents
 
 - [[Home]]
 
-### Introduction
+## Introduction
 
 - [[Getting Started]]
 
-### Documentation
+## Documentation
 
 - [[Features]]
 - [[FAQ]]
 
-### Advanced
+## Advanced
 
 - [[Technical Rundown]]
