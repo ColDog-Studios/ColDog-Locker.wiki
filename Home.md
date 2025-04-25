@@ -1,5 +1,3 @@
-# Welcome to the ColDog Locker wiki!
-
 > [!NOTE]
 > This Wiki is currently under construction
 
