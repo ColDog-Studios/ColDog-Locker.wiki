@@ -2,8 +2,6 @@
 
 [[Home]]
 
----
-
 ### Introduction
 
 - [[Getting Started]]
